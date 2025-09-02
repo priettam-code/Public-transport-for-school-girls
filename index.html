@@ -1,79 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Safe Paths to School</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Transport for School Girls</title>
   <style>
-    body { font-family: 'Poppins', sans-serif; margin:0; background:#f7f7fb; color:#333; }
-    header { background:#ff6b6b; color:#fff; padding:1rem; text-align:center; }
-    header h1 { margin:0; }
-    nav a { color:#fff; margin:0 10px; text-decoration:none; font-weight:600; }
-    .hero { text-align:center; padding:2rem; background:#ffd166; }
-    .hero img { max-width:90%; border-radius:12px; box-shadow:0 6px 14px rgba(0,0,0,.2); }
-    section { max-width:1100px; margin:2rem auto; padding:0 1rem; }
-    h2 { color:#b5179e; }
-    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1rem; }
-    .card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,.1); }
-    .card img { width:100%; height:180px; object-fit:cover; }
-    .card p { padding:0.8rem; }
-    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:0.8rem; }
-    .gallery img { width:100%; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,.1); cursor:pointer; transition:transform .2s; }
-    .gallery img:hover { transform:scale(1.05); }
-    footer { text-align:center; padding:1rem; background:#4cc9f0; color:#fff; margin-top:2rem; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9ff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff6ec7, #6ec6ff);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    .hero {
+      text-align: center;
+      padding: 20px;
+    }
+    .hero img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #8a2be2;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+      padding: 10px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
   </style>
 </head>
 <body>
+  <header>
+    <h1>Safe Public Transport for School Girls</h1>
+    <p>Towards a safer and brighter future</p>
+  </header>
 
-<header>
-  <h1>Safe Paths to School</h1>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#solutions">Solutions</a>
-    <a href="#gallery">Gallery</a>
-  </nav>
-</header>
-
-<div class="hero">
-  <h2>Empowering girls with safe, reliable public transport</h2>
-  <img src="https://images.unsplash.com/photo-1520975815367-53ad4a5219b5?q=80&w=800" alt="School students boarding a bus">
-</div>
-
-<section id="about">
-  <h2>Why Safe Transport Matters</h2>
-  <p>Safe transport ensures that girls can reach school on time, reducing dropouts and opening doors for opportunities.</p>
-  <div class="cards">
-    <div class="card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=800"><p>Well-lit bus stops improve security.</p></div>
-    <div class="card"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800"><p>Reliable buses help with punctuality.</p></div>
-    <div class="card"><img src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?q=80&w=800"><p>Metro and rail reduce long commutes.</p></div>
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1596495578065-3b5b7b9d8b92?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="School bus with students">
   </div>
-</section>
 
-<section id="solutions">
+  <h2>About the Issue</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Girls walking to school">
+      <p>Many girls face difficulties reaching school safely.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558024920-b388f1f38f6a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Public bus crowd">
+      <p>Lack of safe and reliable transport affects attendance.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Girls in uniform">
+      <p>Addressing this can improve education and equality.</p>
+    </div>
+  </div>
+
   <h2>Possible Solutions</h2>
-  <div class="cards">
-    <div class="card"><img src="https://images.unsplash.com/photo-1520974719713-1f2b692c0c0c?q=80&w=800"><p>Dedicated school buses.</p></div>
-    <div class="card"><img src="https://images.unsplash.com/photo-1520975842206-5d98a3c99f4c?q=80&w=800"><p>Cycle-to-school programs.</p></div>
-    <div class="card"><img src="https://images.unsplash.com/photo-1520975481890-2e46f0cde84a?q=80&w=800"><p>Mobile safety apps with live tracking.</p></div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="School bus">
+      <p>Dedicated school buses.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975922071-36396c1f550a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cycling to school">
+      <p>Cycle-to-school programs.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Safety app on phone">
+      <p>Mobile safety apps with live tracking.</p>
+    </div>
   </div>
-</section>
 
-<section id="gallery">
   <h2>Gallery</h2>
-  <div class="gallery">
-    <img src="https://source.unsplash.com/featured/?school,bus,girls&sig=11" alt="">
-    <img src="https://source.unsplash.com/featured/?students,public,transport&sig=12" alt="">
-    <img src="https://source.unsplash.com/featured/?metro,train,students&sig=13" alt="">
-    <img src="https://source.unsplash.com/featured/?cycle,school,girls&sig=14" alt="">
-    <img src="https://source.unsplash.com/featured/?school,gate,students&sig=15" alt="">
-    <img src="https://source.unsplash.com/featured/?bus,stop,students&sig=16" alt="">
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smiling schoolgirls"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1523473827539-2a64d0a3e41b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bus in city"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909ccb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Classroom of girls"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Student with backpack"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Safe transport"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Girls smiling"></div>
   </div>
-</section>
 
-<footer>
-  <p>© 2025 Safe Paths to School — Student Project</p>
-</footer>
-
+  <footer>
+    <p>© 2025 Safe Transport Initiative</p>
+  </footer>
 </body>
 </html>
+
